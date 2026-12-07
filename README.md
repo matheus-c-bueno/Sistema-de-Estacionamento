@@ -1,4 +1,4 @@
-# CRUD de Produtos - Empresa A
+# Sistema de Estacionamento
 Cadastro de produtos com **Java**, **Swing** e **MySQL**, desenvolvido no curso Técnico em Desenvolvimento de Sistemas do SENAI.
 
 O sistema cadastra, lista, altera, exclui e busca Informações de um estacionamento (Id, Nome, Veículo, Pátio, Estacionamento),
