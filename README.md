@@ -18,3 +18,4 @@ pelo Terminal (`MenuEstacionamento`) ou por uma janela (`TelaEstacionamento`).
 ## Autor
 
 Matheus de Carvalho Bueno - [github.com/matheus-c-bueno] 
+Mathias Serpa - [github.com/mathiasserpa-max]
