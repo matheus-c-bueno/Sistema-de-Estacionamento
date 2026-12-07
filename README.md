@@ -11,7 +11,7 @@ pelo Terminal (`MenuEstacionamento`) ou por uma janela (`TelaEstacionamento`).
 
 ## Como Executar 
 1. No MySQL workbench, execute o script `SQL_estacionamento.sql`.
-2. Copie o arquivo `db.properties.exemplo`, renomeie a cópia para `db.properties` e coloque a senha do seu MySQL.
+2. Crie o arquivo `db.properties` e coloque as informações do seu MySQL.
 3. Abra a pasta do projeto no VS Code.
 4. Execute `TesteConexao.java` para conferir a conexao e depois `TelaEstacionamento.java` ou `MenuEstacionamento.java`.
 
